@@ -27,7 +27,7 @@ https://<random>.trycloudflare.com/t/<token>/<name>/mcp   → your agent
 ```sh
 pkg update
 pkg install nodejs git python cloudflared
-git clone https://github.com/<you>/termux-mcp
+git clone https://github.com/Figsh/termux-mcp
 cd termux-mcp
 npm link            # puts `termux-mcp` on your PATH
 termux-mcp doctor
