@@ -1,0 +1,19 @@
+{
+  "name": "termux-mcp",
+  "version": "0.1.0",
+  "description": "Run local MCP servers (npm, Python, git repos) on Termux and expose them to AI agents over authenticated HTTP.",
+  "type": "module",
+  "bin": {
+    "termux-mcp": "bin/termux-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=18.3"
+  },
+  "keywords": ["mcp", "model-context-protocol", "termux", "android", "ai-agents"],
+  "license": "MIT"
+}
